@@ -76,12 +76,12 @@
 	<blobs>
 		<blobs-category id="skybox">
 			<blobs-group id="Skybox Crash" baseUrl="data/dxt1/skyboxes/crash">
-				<blob id="left" file="left.png"/>
-				<blob id="front" file="front.png"/>
-				<blob id="right" file="right.png"/>
-				<blob id="back" file="back.png"/>
-				<blob id="top" file="top.png"/>
-				<blob id="bottom" file="bottom.png"/>
+				<blob id="left" file="left.atf"/>
+				<blob id="front" file="front.atf"/>
+				<blob id="right" file="right.atf"/>
+				<blob id="back" file="back.atf"/>
+				<blob id="top" file="top.atf"/>
+				<blob id="bottom" file="bottom.atf"/>
 			</blobs-group>
 		</blobs-category>
 	</blobs>
